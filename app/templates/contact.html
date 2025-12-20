@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - UI Sentinel{% endblock %}
+
+{% block content %}
+    <h2>Contact Us</h2>
+    
+    {% if message_text %}
+        <div class="{{ message_type }}">{{ message_text }}</div>
+    {% endif %}
+
+    <form method="POST" action="{{ url_for('contact') }}">
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5"></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+    </form>
+    
+    <p><a href="{{ url_for('login') }}">Back to Login</a></p>
+{% endblock %}
+

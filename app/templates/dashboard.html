@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}UI Sentinel Dashboard{% endblock %}
+
+{% block navbar %}
+<div class="navbar">
+    <div class="logo">UI Sentinel</div>
+    <div class="links">
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+</div>
+{% endblock %}
+
+{% block content %}
+    <h1>Welcome, {{ username }}!</h1>
+    
+    <div class="card" style="border: 1px solid #ddd; padding: 15px; border-radius: 4px; margin-top: 20px;">
+        <h3>Your recent activity</h3>
+        <p>No recent activity to show.</p>
+    </div>
+{% endblock %}
+

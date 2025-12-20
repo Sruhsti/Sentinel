@@ -1,0 +1,36 @@
+urls:
+  base: "http://localhost:5000"
+  login: "/login"
+  contact: "/contact"
+  dashboard: "/dashboard"
+
+selectors:
+  login:
+    username: "#username"
+    password: "#password"
+    submit: "button[type='submit']"
+    error_banner: ".error"
+    
+  contact:
+    name: "#name"
+    email: "#email"
+    message: "#message"
+    submit: "button[type='submit']"
+    success_message: ".success"
+    error_message: ".error"
+
+  dashboard:
+    navbar_logo: ".navbar .logo"
+    navbar_links: ".navbar .links a"
+    heading: "h1"
+    activity_card: ".card"
+    footer: "footer"
+
+test_data:
+  valid_user:
+    username: "demo"
+    password: "password123"
+  invalid_user:
+    username: "demo"
+    password: "wrongpass"
+
